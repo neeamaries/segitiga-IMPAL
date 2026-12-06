@@ -38,9 +38,9 @@ segitiga-IMPAL/
     │   └── Segitiga.java
     └── test/java/com/kelompok/segitiga/
         ├── SegitigaNormalTest.java       (Anggota 1)
-        ├── SegitigaSikuPecahanTest.java  (Anggota 2)
+        ├── SegitigaSikuPecahanTest.java  (A’ilah Nailul Fa’izah)
         ├── SegitigaInvalidTest.java      (Anggota 3)
-        ├── SegitigaBatasTest.java        (Anggota 4)
+        ├── SegitigaBatasTest.java        (Fathir Al Farih)
         └── SegitigaInputTest.java        (Bethari Nevyta Amaries)
 ```
 
