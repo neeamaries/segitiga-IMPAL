@@ -38,9 +38,9 @@ segitiga-IMPAL/
     │   └── Segitiga.java
     └── test/java/com/kelompok/segitiga/
         ├── SegitigaNormalTest.java       (Anggota 1)
-        ├── SegitigaSikuPecahanTest.java  (Anggota 2)
+        ├── SegitigaSikuPecahanTest.java  (A’ilah Nailul Fa’izah)
         ├── SegitigaInvalidTest.java      (Anggota 3)
-        ├── SegitigaBatasTest.java        (Anggota 4)
+        ├── SegitigaBatasTest.java        (Fathir Al Farih)
         └── SegitigaInputTest.java        (Bethari Nevyta Amaries)
 ```
 
@@ -51,9 +51,9 @@ Jangan membuat folder `src` di dalam `src`. Maven hanya membaca `src/main/java` 
 | Anggota | File | Cakupan |
 |---|---|---|
 | 1 | `SegitigaNormalTest.java` | Sembarang, sama sisi, sama kaki (3 urutan) |
-| 2 | `SegitigaSikuPecahanTest.java` | Siku-siku (beberapa urutan), pecahan dalam dan luar toleransi |
+| A’ilah Nailul Fa’izah | `SegitigaSikuPecahanTest.java` | Siku-siku (beberapa urutan), pecahan dalam dan luar toleransi |
 | 3 | `SegitigaInvalidTest.java` | Sisi 0, sisi negatif, semua sisi 0 |
-| 4 | `SegitigaBatasTest.java` | `a + b = c` dan `a + b < c` (3 urutan), nilai tepat di atas batas |
+| Fathir Al Farih | `SegitigaBatasTest.java` | `a + b = c` dan `a + b < c` (3 urutan), nilai tepat di atas batas |
 | Bethari Nevyta Amaries | `Segitiga.java`, `SegitigaInputTest.java`, `pom.xml`, README, laporan | Class utama, input bukan angka / kurang dari 3 nilai, integrasi |
 
 ## Prasyarat
