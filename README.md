@@ -37,9 +37,9 @@ segitiga-IMPAL/
     ├── main/java/com/kelompok/segitiga/
     │   └── Segitiga.java
     └── test/java/com/kelompok/segitiga/
-        ├── SegitigaNormalTest.java       (Anggota 1)
+        ├── SegitigaNormalTest.java       (Julio Chrysanto Tanlain)
         ├── SegitigaSikuPecahanTest.java  (A’ilah Nailul Fa’izah)
-        ├── SegitigaInvalidTest.java      (Anggota 3)
+        ├── SegitigaInvalidTest.java      (Misael Arafian Fonataba)
         ├── SegitigaBatasTest.java        (Fathir Al Farih)
         └── SegitigaInputTest.java        (Bethari Nevyta Amaries)
 ```
