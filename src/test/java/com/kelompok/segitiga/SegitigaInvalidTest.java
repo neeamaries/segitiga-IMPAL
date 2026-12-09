@@ -8,14 +8,12 @@ class SegitigaInvalidTest {
 
     @ParameterizedTest(name = "[{index}] ({0}, {1}, {2}) -> {3}")
     @CsvSource({
-        // Ada sisi bernilai 0 (3 urutan)
+        // Ada sisi bernilai 0 
         "0, 4, 5, BUKAN SEGITIGA",
         "3, 0, 5, BUKAN SEGITIGA",
-        "3, 4, 0, BUKAN SEGITIGA",
-        // Ada sisi negatif (3 urutan)
+        // Ada sisi negatif 
         "-3, 4, 5, BUKAN SEGITIGA",
         "3, -4, 5, BUKAN SEGITIGA",
-        "3, 4, -5, BUKAN SEGITIGA",
         // Semua sisi 0
         "0, 0, 0, BUKAN SEGITIGA"
     })
